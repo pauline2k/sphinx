@@ -16,7 +16,7 @@ location blocks and the proxy snippet),
    or run the script from a checkout; it installs to `/opt/sphinxdrill`, creates the `sphinxdrill`
    system user and venv, installs and starts the service).
 2. Before touching nginx, check the new app directly:
-   `curl -s localhost:8000/latin.php?paradigm=amo | head`.
+   `curl -s 'localhost:8000/latin.php?paradigm=accendo' | head`.
 3. Compare old and new while nginx still serves the old site:
    `python3 deploy/compare_sites.py https://sphinx.metameat.net http://127.0.0.1:8000`.
    Expected: every Latin page identical; Greek pages identical except the ones the PHP 8 upgrade
