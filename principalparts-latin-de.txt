@@ -1,0 +1,141 @@
+spacer,spacer,spacer,spacer,spacer,r
+accendo,accendere,accendi,accensum,anzünden,3
+adiuuo,adiuuare,adiuui,adiutum,helfen,1
+ago,agere,egi,actum,handeln,3
+amitto,amittere,amisi,amissum,lassen,3
+amplector,amplecti,amplexus,amplexum,umarmen,3
+aperio,aperire,aperui,apertum,öffnen,4
+ardeo,ardere,arsi,-,brennen,2
+ascendo,ascendere,ascendi,ascensum,hinaufsteigen,3
+audeo,audere,-,ausum,wagen,2
+audio,audire,audiui,auditum,hören,4
+augeo,augere,auxi,auctum,vergrößern,2
+bibo,bibere,bibi,-,trinken,3
+capio,capere,cepi,captum,nehmen,0
+carpo,carpere,carpsi,carptum,pflücken,2
+caueo,cauere,caui,cautum,sich hüten,2
+cedo,cedere,cessi,cessum,weichen,3
+censeo,censere,censui,censum,beschließen,2
+cingo,cingere,cinxi,cinctum,umgeben,3
+claudo,claudere,clausi,clausum,schließen,3
+coepi,-,coepi,coeptum,beginnen,3
+cognosco,cognoscere,cognoui,cognitum,kennenlernen,3
+confido,confidere,-,confisum,vertrauen,3
+confiteor,confiteri,confessus,confessum,gestehen,2
+conor,conari,conatus,conatum,versuchen,1
+constituo,constituere,constitui,constitutum,sich entschließen,3
+coquo,coquere,coxi,coctum,kochen/backen,3
+credo,credere,credidi,creditum,glauben,3
+cubo,cubare,cubui,cubitum,liegen,1
+cupio,cupere,cupiui,cupitum,begehren,0
+decipio,decipere,decepi,deceptum,täuschen,0
+defendo,defendere,defendi,defensum,verteidigen,3
+deleo,delere,deleui,deletum,zerstören,2
+descendo,descendere,descendi,descensum,hinabsteigen,3
+dico,dicere,dixi,dictum,sagen,3
+diligo,diligere,dilixi,dilectum,verehren/lieben,3
+do,dare,dedi,datum,geben,1
+doceo,docere,docui,doctum,lehren,2
+domo,domare,domui,domitum,zähmen,1
+duco,ducere,duxi,ductum,führen,3
+eo,ire,ii,-,gehen,5
+euado,euadere,euasi,euasum,entkommen,3
+experior,experiri,expertus,expertum,versuchen,4
+facio,facere,feci,factum,machen,0
+faueo,fauere,faui,fautum,begünstigen,2
+fero,ferre,tuli,latum,tragen,5
+fio,fieri,-,factum,werden/gemacht werden,3
+fleo,flere,fleui,fletum,weinen,2
+foueo,fouere,foui,fotum,pflegen,2
+fruor,frui,fructus,fructum,genießen,3
+fugio,fugere,fugi,-,fliehen,0
+fulgeo,fulgere,fulsi,-,glänzen,2
+fungor,fungi,functus,functum,verrichten,3
+gaudeo,gaudere,-,gauisus,sich freuen,2
+gero,gerere,gessi,gestum,tragen/ausführen,3
+gradior,gradi,gressus,gressum,schreiten,0
+iacio,iacere,ieci,iactum,werfen,0
+induo,induere,indui,indutum,anziehen,3
+inspicio,inspicere,inspexi,inspectum,hineinsehen/inspizieren,0
+intellego,intellegere,intellexi,intellectum,verstehen,3
+inuenio,inuenire,inueni,inuentum,vorfinden,4
+iubeo,iubere,iussi,iussum,befehlen,2
+iungo,iungere,iunxi,iunctum,verbinden,3
+iuuo,iuuare,iuui,iutum,helfen,1
+labor,labi,lapsus,lapsum,entgleiten,3
+laedo,laedere,laesi,laesum,verletzen,3
+lauo,lauare,laui,lautum,waschen,1
+lego,legere,legi,lectum,lesen,3
+loquor,loqui,locutus,locutum,sprechen,3
+luceo,lucere,luxi,-,shine,2
+ludo,ludere,lusi,lusum,spielen,3
+lugeo,lugere,luxi,-,trauern,2
+malo,malle,malui,-,vorziehen,5
+maneo,manere,mansi,mansum,bleiben,2
+memini,-,memini,-,sich erinnern,3
+metuo,metuere,metui,metutum,sich fürchten,0
+mitto,mittere,misi,missum,senden,3
+moneo,monere,monui,monitum,mahnen/belehren,2
+mordeo,mordere,momordi,morsum,beißen,2
+morior,mori,mortuus,mortuum,sterben,0
+moueo,mouere,moui,motum,bewegen,2
+neglego,neglegere,neglexi,neglectum,vernachlässigen,3
+nolo,nolle,nolui,-,sich weigern,5
+nubo,nubere,nupsi,nuptum,heiraten,3
+odi,-,odi,osum,hassen,3
+operio,operire,operui,opertum,bedecken,4
+opprimo,opprimere,oppressi,oppressum,niederdrücken/überraschen,3
+ordior,ordiri,orsus,orsum,anfangen,4
+orior,oriri,ortus,ortum,aufgehen/sich erheben,4
+ostendo,ostendere,ostendi,ostensum,zeigen,3
+paro,parare,paraui,paratum,vorbereiten,1
+patior,pati,passus,passum,leiden,0
+pendeo,pendere,pependi,-,hängen,2
+perficio,perficere,perfeci,perfectum,vollenden,0
+pergo,pergere,perrexi,perrectum,weitergehen,3
+plaudo,plaudere,plausi,plausum,klatschen,3
+posco,poscere,poposci,-,forden,3
+possideo,possidere,possedi,possesum,besitzen,2
+possum,posse,potui,-,können,5
+potior,potiri,potitus,potitum,erlangen,4
+progredior,progredi,progressus,progressum,vorrücken,0
+promitto,promittere,promisi,promissum,versprechen,3
+queror,queri,questus,questum,sich beschweren,3
+rapio,rapere,rapui,raptum,heftig ergreifen,0
+reddo,redere,reddidi,redditum,zurückgeben,3
+rego,regere,rexi,rectum,regieren,3
+reor,reri,ratus,ratum,meinen,2
+respondeo,respondere,respondi,responsum,antworten,2
+rideo,ridere,risi,risum,lachen,2
+salio,salire,salui,-,tanzen,4
+scribo,scribere,scripsi,scriptum,schreiben,3
+seco,secare,secui,sectum,zerschneiden,1
+sedeo,sedere,sedi,sessum,sitzen,2
+sentio,sentire,sensi,sensum,fühlen,4
+sequor,sequi,secutus,secutum,folgen,3
+soleo,solere,-,solitus,gewohnt sein,2
+soluo,soluere,solui,solutum,befreien,3
+spondeo,spondere,spopondi,sponsum,sich verpflichten,2
+sto,stare,steti,statum,stehen,1
+suadeo,suadere,suasi,suasum,überreden,2
+sum,esse,fui,-,sein,5
+sumo,sumere,sumpsi,sumptum,nehmen,3
+surgo,surgere,surrexi,surrectum,erheben,3
+tango,tangere,tetigi,tactum,anfassen,3
+tego,tegere,texi,tectum,bedecken,3
+teneo,tenere,tenui,tentum,halten,2
+torqueo,torquere,torsi,tortum,drehen,2
+traho,trahere,traxi,tractum,ziehen,3
+ueho,uehere,uexi,uectum,bewegen/fortschaffen,3
+uenio,uenire,ueni,uentum,kommen,4
+uereor,uereri,ueritus,ueritum,sich fürchten,2
+uerto,uertere,uerti,uersum,drehen,3
+ueto,uetare,uetui,uetitum,verbieten,1
+uideo,uidere,uidi,uisum,sehen,2
+uinco,uincere,uici,uictum,siegen,3
+uincio,uincire,uinxi,uinctum,binden,4
+uiso,uisere,uisi,-,besichtigen,3
+uiuo,uiuere,uixi,uictum,leben,3
+uolo,uelle,uolui,-,wollen,5
+uoluo,uoluere,uolui,uolutum,rollen,2
+uoueo,uouere,uoui,uotum,geloben,2

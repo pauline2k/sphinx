@@ -1,0 +1,142 @@
+spacer,spacer,spacer,spacer,spacer,r
+accendo,accendere,accendi,accensum,light a fire,3
+adiuuo,adiuuare,adiuui,adiutum,help,1
+ago,agere,egi,actum,do,3
+amitto,amittere,amisi,amissum,lose,3
+amplector,amplecti,amplexus,amplexum,embrace,3
+aperio,aperire,aperui,apertum,open,4
+ardeo,ardere,arsi,-,burn,2
+ascendo,ascendere,ascendi,ascensum,climb,3
+audeo,audere,-,ausum,dare,2
+audio,audire,audiui,auditum,hear,4
+augeo,augere,auxi,auctum,increase,2
+bibo,bibere,bibi,-,drink,3
+capio,capere,cepi,captum,take,0
+carpo,carpere,carpsi,carptum,pick,2
+caueo,cauere,caui,cautum,beware,2
+cedo,cedere,cessi,cessum,yield,3
+censeo,censere,censui,censum,judge,2
+cingo,cingere,cinxi,cinctum,surround,3
+claudo,claudere,clausi,clausum,shut,3
+coepi,-,coepi,coeptum,have begun,3
+cognosco,cognoscere,cognoui,cognitum,come to know,3
+confido,confidere,-,confisum,trust,3
+confiteor,confiteri,confessus,confessum,confess,2
+conor,conari,conatus,conatum,try,1
+constituo,constituere,constitui,constitutum,decide,3
+coquo,coquere,coxi,coctum,cook,3
+credo,credere,credidi,creditum,believe,3
+cubo,cubare,cubui,cubitum,lie down,1
+cupio,cupere,cupiui,cupitum,desire,0
+decipio,decipere,decepi,deceptum,deceive,0
+defendo,defendere,defendi,defensum,defend,3
+deleo,delere,deleui,deletum,destroy,2
+defendo,defendere,defendi,defensum,defend,3
+descendo,descendere,descendi,descensum,climb down,3
+dico,dicere,dixi,dictum,speak,3
+diligo,diligere,dilixi,dilectum,love,3
+do,dare,dedi,datum,give,1
+doceo,docere,docui,doctum,teach,2
+domo,domare,domui,domitum,tame,1
+duco,ducere,duxi,ductum,lead,3
+eo,ire,ii,-,go,5
+euado,euadere,euasi,euasum,escape,3
+experior,experiri,expertus,expertum,try,4
+facio,facere,feci,factum,make,0
+faueo,fauere,faui,fautum,favor,2
+fero,ferre,tuli,latum,carry,5
+fio,fieri,-,factum,become/be made,3
+fleo,flere,fleui,fletum,weep,2
+foueo,fouere,foui,fotum,cherish,2
+fruor,frui,fructus,fructum,enjoy,3
+fugio,fugere,fugi,-,flee,0
+fulgeo,fulgere,fulsi,-,shine,2
+fungor,fungi,functus,functum,perform,3
+gaudeo,gaudere,-,gauisus,rejoice,2
+gero,gerere,gessi,gestum,do,3
+gradior,gradi,gressus,gressum,walk,0
+iacio,iacere,ieci,iactum,throw,0
+induo,induere,indui,indutum,put on,3
+inspicio,inspicere,inspexi,inspectum,look into,0
+intellego,intellegere,intellexi,intellectum,understand,3
+inuenio,inuenire,inueni,inuentum,find,4
+iubeo,iubere,iussi,iussum,order,2
+iungo,iungere,iunxi,iunctum,join,3
+iuuo,iuuare,iuui,iutum,help,1
+labor,labi,lapsus,lapsum,slip,3
+laedo,laedere,laesi,laesum,harm,3
+lauo,lauare,laui,lautum,wash,1
+lego,legere,legi,lectum,read,3
+loquor,loqui,locutus,locutum,speak,3
+luceo,lucere,luxi,-,shine,2
+ludo,ludere,lusi,lusum,play,3
+lugeo,lugere,luxi,-,mourn,2
+malo,malle,malui,-,prefer,5
+maneo,manere,mansi,mansum,remain,2
+memini,-,memini,-,remember,3
+metuo,metuere,metui,metutum,fear,0
+mitto,mittere,misi,missum,send,3
+moneo,monere,monui,monitum,advise,2
+mordeo,mordere,momordi,morsum,bite,2
+morior,mori,mortuus,mortuum,die,0
+moueo,mouere,moui,motum,move,2
+neglego,neglegere,neglexi,neglectum,neglect,3
+nolo,nolle,nolui,-,refuse,5
+nubo,nubere,nupsi,nuptum,marry,3
+odi,-,odi,osum,hate,3
+operio,operire,operui,opertum,cover,4
+opprimo,opprimere,oppressi,oppressum,surprise,3
+ordior,ordiri,orsus,orsum,begin,4
+orior,oriri,ortus,ortum,arise,4
+ostendo,ostendere,ostendi,ostensum,show,3
+paro,parare,paraui,paratum,prepare,1
+patior,pati,passus,passum,suffer,0
+pendeo,pendere,pependi,-,hang,2
+perficio,perficere,perfeci,perfectum,complete,0
+pergo,pergere,perrexi,perrectum,carry on,3
+plaudo,plaudere,plausi,plausum,clap,3
+posco,poscere,poposci,-,demand,3
+possideo,possidere,possedi,possesum,possess,2
+possum,posse,potui,-,be able,5
+potior,potiri,potitus,potitum,acquire,4
+progredior,progredi,progressus,progressum,advance,0
+promitto,promittere,promisi,promissum,promise,3
+queror,queri,questus,questum,complain,3
+rapio,rapere,rapui,raptum,seize,0
+reddo,redere,reddidi,redditum,give back,3
+rego,regere,rexi,rectum,reign,3
+reor,reri,ratus,ratum,think,2
+respondeo,respondere,respondi,responsum,reply,2
+rideo,ridere,risi,risum,laugh,2
+salio,salire,salui,-,dance,4
+scribo,scribere,scripsi,scriptum,write,3
+seco,secare,secui,sectum,cut,1
+sedeo,sedere,sedi,sessum,sit,2
+sentio,sentire,sensi,sensum,feel,4
+sequor,sequi,secutus,secutum,follow,3
+soleo,solere,-,solitus,be accustomed,2
+soluo,soluere,solui,solutum,release,3
+spondeo,spondere,spopondi,sponsum,pledge,2
+sto,stare,steti,statum,give,1
+suadeo,suadere,suasi,suasum,persuade,2
+sum,esse,fui,-,be,5
+sumo,sumere,sumpsi,sumptum,take,3
+surgo,surgere,surrexi,surrectum,rise,3
+tango,tangere,tetigi,tactum,touch,3
+tego,tegere,texi,tectum,cover,3
+teneo,tenere,tenui,tentum,hold,2
+torqueo,torquere,torsi,tortum,twist,2
+traho,trahere,traxi,tractum,drag,3
+ueho,uehere,uexi,uectum,carry,3
+uenio,uenire,ueni,uentum,come,4
+uereor,uereri,ueritus,ueritum,fear,2
+uerto,uertere,uerti,uersum,turn,3
+ueto,uetare,uetui,uetitum,forbid,1
+uideo,uidere,uidi,uisum,see,2
+uinco,uincere,uici,uictum,conquer,3
+uincio,uincire,uinxi,uinctum,bind,4
+uiso,uisere,uisi,-,go to see,3
+uiuo,uiuere,uixi,uictum,live,3
+uolo,uelle,uolui,-,wish,5
+uoluo,uoluere,uolui,uolutum,roll,2
+uoueo,uouere,uoui,uotum,vow,2

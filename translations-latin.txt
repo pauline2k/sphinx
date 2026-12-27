@@ -1,0 +1,241 @@
+Latin
+Latein
+
+## Selection
+
+View all paradigms
+Alle Paradigmen anzeigen
+
+About this site
+Über diese Seite
+
+Include in drill:
+In Übung einbeziehen:
+
+Return to drill
+Zur Übung zurückkehren
+
+begin drill
+Übung starten
+
+first conjugation (paro)
+Erste Konjugation (paro)
+
+second conjugation (moneo)
+Zweite Konjugation (moneo)
+
+third conjugation (rego)
+Dritte Konjugation (rego)
+
+third/fourth conjugation (capio)
+Dritte/Vierte Konjugation (capio)
+
+fourth conjugation (audio)
+Vierte Konjugation (audio)
+
+irregular verbs (sum, possum, eo)
+Unregelmäßige Verben (sum, possum, eo)
+
+present
+Präsens
+
+imperfect
+Imperfekt
+
+future
+Futur I
+
+perfect
+Perfekt
+
+pluperfect
+Plusquamperfekt
+
+future perfect
+Futur II
+
+active
+Aktiv
+
+passive
+Passiv
+
+indicative
+Indikativ
+
+imperative
+Imperativ
+
+subjunctive
+Konjunktiv
+
+infinitive
+Infinitiv
+
+gerundive
+Gerundivum
+
+participles
+Partizipien
+
+## Drill
+
+person;
+Person;
+
+tense;
+Tempus;
+
+mood;
+Modus;
+
+voice
+Diathese
+
+of dictionary form
+des Lemmas
+
+submit
+Absenden
+
+## person (you might leave out "Person" between "1." and "Sg.lar" etc., but that's how it's usally said in Germany)
+
+1st singular
+1. Person Singular
+
+2nd singular
+2. Person Singular
+
+3rd singular
+3. Person Singular
+
+1st plural
+1. Person Plural
+
+2nd plural
+2. Person Plural
+
+3rd plural
+3. Person Plural
+
+--Gerundives/Participles--
+--Gerundiva/Partizipien
+
+# I changed the order here to how it is said in Germany, you can of course move "Mask". etc. back to the beginning if you so desire.
+
+m sing. nom.
+Nom. Sg. Mask.
+
+f sing. nom.
+Nom. Sg. Fem.
+
+n sing. nom./acc.
+Nom./Akk. Sg. Neut.
+
+m sing. acc.
+Akk. Sg. Mask.
+
+f sing. acc.
+Akk. Sg. Fem.
+
+m/n sing. gen.
+Gen. Sg. Mask./Neut.
+
+f sing. gen.
+Gen. Sg. Fem.
+
+m/n sing. dat./abl.
+Dat./Abl. Sg. Mask./Neut.
+
+f sing. dat.
+Dat. Sg. Fem.
+
+f sing. abl.
+Abl. Sg. Fem.
+
+m plur. nom.
+Nom. Pl. Mask.
+
+f plur. nom.
+Nom. Pl. Fem.
+
+n plur. nom./acc.
+Nom./Akk. Pl. Neut.
+
+m plur. acc.
+Akk. Pl. Mask.
+
+f plur. acc.
+Akk. Pl. Fem.
+
+m/n plur. gen.
+Gen. Pl. Mask/Neut.
+
+f plur. gen.
+Gen. Pl. Fem.
+
+m/f/n plur. dat./abl.
+Dat./Abl. Pl. Mask./Fem./Neut.
+
+## tense
+# see above
+
+## mood
+# see above
+
+## voice
+# see above
+
+## incorrect answer
+
+Incorrect.
+Falsch.
+
+is the {person} form of the {tense} {mood} {voice} of {verb}.
+ist die {person} {mood} {tense} {voice} von {verb}.
+# e.g. "ist die 2. Person Pl.l Konjunktiv Plusquamperfekt Aktiv von uolo, "wollen".
+
+You selected the {person} form of the {tense} {mood} {voice} of {verb}, which is {verb2}.
+# formal:
+Sie haben die {person} {mood} {tense} {voice} von {verb} ausgewählt, die {verb2} lautet.
+# informal:
+Du hast die {person} {mood} {tense} {voice} von {verb} ausgewählt, die {verb2} lautet.
+
+View paradigm: {verb}
+Zeige Paradigma: {verb}
+
+next verb
+Nächstes Verb
+
+[...], which is not a valid form.
+[...], die keine gültige Form ist.
+
+## correct answer
+
+Correct!
+Richtig!
+
+is the {person} form of the {tense} {mood} {voice} of {verb}.
+ist die {person} {mood} {tense} {voice} von {verb}.
+
+## Paradigms
+
+Verb Paradigm: {verb}
+Paradigma: {verb}
+
+active voice
+Aktiv
+
+passive voice
+Passiv
+
+Gerund
+Gerundium
+
+Gerundive
+Gerundivum
+
+Supine
+Supinum
+
+# for the rest (present indicative etc.) see above.

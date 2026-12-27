@@ -1,0 +1,103 @@
+
+<html>
+
+
+<head><title>Sphinx classical grammar drill</title>
+<style>
+
+p {
+  font-family:georgia;
+  font-size:10pt;
+  line-height:14pt;
+}
+
+p.header {
+  font-size:13pt;
+  color:#ffffff;
+  padding-top:8px;
+  padding-bottom:8px;
+}
+
+td.menu {  
+  padding-top:5px;
+}
+
+A:link {color:#99664F;} 
+A:visited {color:#99664F;}
+A:hover {color:#dd994F;}
+
+select {
+  font-family:georgia;
+}
+
+p.menu {  
+  font-size:9pt;
+  line-height:13pt;
+}
+
+</style>
+</head>
+
+<body bgcolor=#eeeecc>
+<table border=0 width=600>
+<tr><td colspan=3 bgcolor=#663333 cellpadding=0 align=center valign=middle>
+<p class=header>
+[Greek] <a href=latin.php>[Latin]</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[en] <a href="sphinx-de.php">[de]</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Σφίγξ Classical Grammar Drill&nbsp;&nbsp;
+
+<tr>
+
+
+<form name=verb method="post" action="/sphinx.php">
+
+
+
+<input type="hidden" name="op" value="ds"> 
+<td valign=top>
+<img src=clear.gif border=0 width=300 height=1><br>
+<img src=sphinx.jpg border=0 width=200 height=200>
+<p>
+@@LEFT@@</td>
+<td width=50></td>
+<img src=clear.gif border=0 width=50 height=1><br>
+<td class=menu>
+<img src=clear.gif border=0 width=250 height=1><br>
+<p class=menu>
+<a href=sphinx.php?paradigms target=_top>View all paradigms</a>
+<p class=menu>
+<a href=sphinx_help.html target=_top>About this site</a>
+<p class=menu>
+Include in drill:<p class=menu>
+<input type="checkbox"@@verbs:W0@@ name="verbs[]" value="W0"> verbs in ω (vowel stems, uncontracted)<br>
+<input type="checkbox"@@verbs:W1@@ name="verbs[]" value="W1"> verbs in ω (vowel stems, contracted)<br>
+<input type="checkbox"@@verbs:W2@@ name="verbs[]" value="W2">  verbs in ω (consonant stems)<br>
+<input type="checkbox"@@verbs:OMAI@@ name="verbs[]" value="OMAI"> verbs in ομαι<br>
+<input type="checkbox"@@verbs:MI@@ name="verbs[]" value="MI"> verbs in μι and μαι<br>
+<input type="checkbox"@@verbs:IRR@@ name="verbs[]" value="IRR"> irregular verbs (εἰμί, οἶδα, etc.)<br>
+<p class=menu>
+<input type="checkbox"@@tenses:PRE@@ name="tenses[]" value="PRE"> present<br>
+<input type="checkbox"@@tenses:IMP@@ name="tenses[]" value="IMP"> imperfect<br>
+<input type="checkbox"@@tenses:FUT@@ name="tenses[]" value="FUT"> future<br>
+<input type="checkbox"@@tenses:AOR@@ name="tenses[]" value="AOR"> aorist<br>
+<input type="checkbox"@@tenses:PER@@ name="tenses[]" value="PER"> perfect<br>
+<input type="checkbox"@@tenses:PLU@@ name="tenses[]" value="PLU"> pluperfect<br>
+<p class=menu>
+<input type="checkbox"@@voices:0@@ name="voices[]" value="0"> active<br>
+<input type="checkbox"@@voices:1@@ name="voices[]" value="1"> middle<br>
+<input type="checkbox"@@voices:2@@ name="voices[]" value="2"> passive<br>
+<p class=menu>
+<input type="checkbox"@@moods:IND@@ name="moods[]" value="IND"> indicative<br>
+<input type="checkbox"@@moods:IMP@@ name="moods[]" value="IMP"> imperative<br>
+<input type="checkbox"@@moods:SUB@@ name="moods[]" value="SUB"> subjunctive<br>
+<input type="checkbox"@@moods:OPT@@ name="moods[]" value="OPT"> optative<br>
+<input type="checkbox"@@moods:INF@@ name="moods[]" value="INF"> infinitive<br>
+<input type="checkbox"@@moods:PAR@@ name="moods[]" value="PAR"> participles<br>
+
+</form>
+</table>
+
+
+</body>
+
+
+</html>
+

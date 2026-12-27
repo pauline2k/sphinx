@@ -1,0 +1,193 @@
+Greek
+Griechisch
+
+## Selection
+
+View all paradigms
+Alle Paradigmen anzeigen
+
+About this site
+Über diese Seite
+
+Include in drill:
+In Übung einbeziehen:
+
+Return to drill
+Zur Übung zurückkehren
+
+begin drill
+Übung starten
+
+verbs in ω (vowel stems, uncontracted)
+Verben auf ω (Vokalstämme, unkontrahiert)
+
+verbs in ω (vowel stems, contracted)
+Verben auf ω (Vokalstämme, kontrahiert)
+
+verbs in ω (consonant stems)
+Verben auf ω (Konsonantenstämme)
+
+verbs in ομαι
+Verben auf ομαι
+
+verbs in μι and μαι
+Verben auf μι und μαι
+
+irregular verbs (εἰμί, οἶδα, etc.)
+Unregelmäßige Verben (εἰμί, οἶδα, usw.)
+
+present
+Präsens
+
+imperfect
+Imperfekt
+
+future
+Futur
+
+aorist
+Aorist
+
+perfect
+Perfekt
+
+pluperfect
+Plusquamperfekt
+
+active
+Aktiv
+
+middle
+Medium
+
+passive
+Passiv
+
+indicative
+Indikativ
+
+imperative
+Imperativ
+
+subjunctive
+Konjunktiv
+
+optative
+Optativ
+
+infinitive
+Infinitiv
+
+participles
+Partizipien
+
+## Drill
+
+person;
+Person;
+
+tense;
+Tempus;
+
+mood;
+Modus;
+
+voice
+Diathese
+
+of dictionary form
+des Lemmas
+
+submit
+Absenden
+
+## person (you might leave out "Person" between "1." and "Singular" etc., but that's how it's usally said in Germany)
+
+1st singular
+1. Person Singular
+
+2nd singular
+2. Person Singular
+
+3rd singluar
+3. Person Singular
+
+1st plural
+1. Person Plural
+
+2nd plural
+2. Person Plural
+
+3rd plural
+3. Person Plural
+
+--Participles--
+--Partizipien--
+
+# I changed the order here to how it is said in Germany, you can of course move "Mask". etc. back to the beginning if you so desire.
+
+masc. nom. sing.
+Nom. Sg. Mask.
+
+fem. nom. Sg.
+Nom. Sg. Fem.
+
+neut. nom. sing.
+Nom. Sg. Neut.
+
+## tense
+# see above
+
+## mood
+# see above
+
+## voice
+# see above
+
+## incorrect answer
+
+Incorrect.
+Falsch.
+
+is the {person} form of the {tense} {mood} {voice} of {verb}.
+ist die {person} {mood} {tense} {voice} von {verb}.
+# e.g. "ist die 2. Person Plural Imperativ Präsens Aktiv von ἐάω, "zulassen".
+
+You selected the {person} form of the {tense} {mood} {voice} of {verb}, which is {verb2}.
+# formal:
+Sie haben die {person} {mood} {tense} {voice} von {verb} ausgewählt, die {verb2} lautet.
+# informal:
+Du hast die {person} {mood} {tense} {voice} von {verb} ausgewählt, die {verb2} lautet.
+
+View paradigm: {verb}
+Zeige Paradigma: {verb}
+
+next verb
+Nächstes Verb
+
+[...], which is not a valid form.
+[...], die keine gültige Form ist.
+
+## correct answer
+
+Correct!
+Richtig!
+
+is the {person} form of the {tense} {mood} {voice} of {verb}.
+ist die {person} {mood} {tense} {voice} von {verb}.
+
+## Paradigms
+
+Verb Paradigm: {verb}
+Paradigma: {verb}
+
+active voice
+Aktiv
+
+middle voice
+Medium
+
+passive voice
+Passiv
+
+# for the rest (present indicative etc.) see above.

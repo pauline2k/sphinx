@@ -1,0 +1,13 @@
+[project]
+name = "sphinxdrill"
+version = "0.1.0"
+description = "Sphinx: ancient Greek and Latin verb conjugation drill"
+requires-python = ">=3.9"
+dependencies = []
+
+[project.optional-dependencies]
+test = ["pytest>=8,<9"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
