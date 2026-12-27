@@ -1,6 +1,6 @@
 # Tests and golden data
 
-The golden data in `tests/golden/` was produced from the legacy PHP program, so the Python
+The golden data in `tests/golden/` was produced from the legacy PHP program (`legacy/`), so the Python
 rewrite can be checked against it form by form.
 
 * `oracle-greek*.json.gz`, `oracle-latin*.json.gz` - every form `return_verb_form()` produces for

@@ -6,7 +6,7 @@ recomposes a vowel from those four properties. Both are pure tables, so they
 are extracted mechanically rather than retyped.
 
 Usage: python3 tools/gen_accent_data.py LEGACY_PHP_DIR PHP_BIN WORKDIR
-(LEGACY_PHP_DIR must contain a greek_funcs.php = sphinx.php up to the
+(LEGACY_PHP_DIR = a copy of legacy/ that also contains greek_funcs.php = sphinx.php up to the
  request-handling code, see tests/README.md)
 """
 import json
