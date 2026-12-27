@@ -17,13 +17,14 @@ location blocks and the proxy snippet),
    system user and venv, installs and starts the service).
 2. Before touching nginx, check the new app directly:
    `curl -s localhost:8000/latin.php?paradigm=amo | head`.
-3. Edit the nginx config of `sphinx.metameat.net` as shown in `nginx-sphinx.conf` (it is your
-   current block plus one `location`; `deploy.sh` has already installed the proxy snippet it
-   includes).  `sudo nginx -t && sudo systemctl reload nginx`.
-4. Compare old and new *before* step 3: `python3 deploy/compare_sites.py https://sphinx.metameat.net
-   http://127.0.0.1:8000`.  Expected: every Latin page identical; Greek pages identical except the
-   ones the PHP 8 upgrade broke (the script lists them) and the verbs whose data typos were fixed
-   (see `tests/README.md`).  Afterwards, check the live site in a browser.
+3. Compare old and new while nginx still serves the old site:
+   `python3 deploy/compare_sites.py https://sphinx.metameat.net http://127.0.0.1:8000`.
+   Expected: every Latin page identical; Greek pages identical except the ones the PHP 8 upgrade
+   broke (the script lists them) and the verbs whose data typos were fixed (see `tests/README.md`).
+4. Edit the nginx config of `sphinx.metameat.net` as shown in `nginx-sphinx.conf` (your current
+   block plus one `location`; `deploy.sh` has already installed the proxy snippet it includes).
+   `sudo nginx -t && sudo systemctl reload nginx`, then check the live site in a browser.
+   (If the GitHub repo is private, clone it with a deploy key instead of the https URL.)
 
 Leave `/home/mastodon/metameat/public/sphinx` as it is: nginx keeps serving the images, help page
 and old data files from there, and it is the rollback.
