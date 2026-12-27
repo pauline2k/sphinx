@@ -127,3 +127,9 @@ def test_impossible_settings_say_so(app):
                                                    "verbs[]": ["IRR"], "tenses[]": ["IMP"],
                                                    "voices[]": ["0"], "moods[]": ["IMP"]})
     assert "Settings too restrictive." in body
+
+
+def test_old_links_with_lookalike_vowels_still_work(app):
+    """The legacy German index linked δηλόω with tonos vowels (-q-t-x_C_9)."""
+    status, body = call(app, "/sphinx-de.php", "paradigm=-q-t-x_C_9")
+    assert status == "200 OK" and "Paradigma:" in body

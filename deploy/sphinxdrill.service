@@ -1,0 +1,22 @@
+[Unit]
+Description=Sphinx classical grammar drill
+After=network.target
+
+[Service]
+User=sphinxdrill
+Group=sphinxdrill
+WorkingDirectory=/opt/sphinxdrill/app
+ExecStart=/opt/sphinxdrill/venv/bin/gunicorn --bind 127.0.0.1:8000 --workers 2 --access-logfile - sphinxdrill.web:application
+Restart=on-failure
+# The app only reads its own package; lock everything else down.
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=strict
+ProtectHome=true
+ProtectKernelTunables=true
+ProtectControlGroups=true
+RestrictAddressFamilies=AF_INET AF_INET6 AF_UNIX
+CapabilityBoundingSet=
+
+[Install]
+WantedBy=multi-user.target

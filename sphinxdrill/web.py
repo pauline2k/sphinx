@@ -8,6 +8,7 @@ no dependencies beyond the standard library; any WSGI server will do, e.g.
 ``gunicorn sphinxdrill.web:application`` or ``python -m sphinxdrill``.
 """
 import random
+import unicodedata
 from pathlib import Path
 from urllib.parse import parse_qs
 
@@ -18,10 +19,10 @@ from .urlcodec import decode_greek
 
 STATIC = Path(__file__).resolve().parent / "static"
 STATIC_TYPES = {"sphinx.jpg": "image/jpeg", "clear.gif": "image/gif",
-                "sphinx_help.html": "text/html; charset=utf-8"}
+                "sphinx_help.html": "text/html; charset=UTF-8"}
 SCRIPTS = {"sphinx.php": ("greek", "en"), "sphinx-de.php": ("greek", "de"),
            "latin.php": ("latin", "en"), "latin-de.php": ("latin", "de")}
-HTML = "text/html; charset=utf-8"
+HTML = "text/html; charset=UTF-8"
 
 
 class NotFound(Exception):
@@ -39,7 +40,14 @@ def _settings(form: dict) -> drill.Settings:
 
 def _paradigm_page(site: pages.Site, key: str) -> str:
     if site.kind == "greek":
-        verb = site.find(decode_greek(key))
+        name = decode_greek(key)
+        verb = site.find(name)
+        if verb is None:
+            # Old links may spell a verb with look-alike code points (the legacy
+            # German data had "tonos" vowels): match on the normalised spelling.
+            wanted = unicodedata.normalize("NFC", name)
+            verb = next((v for v in site.verbs
+                         if unicodedata.normalize("NFC", v.dictionary) == wanted), None)
         if verb is None and key.isdigit():           # legacy links by line number
             verb = next((v for v in site.verbs if v.row == int(key)), None)
     else:
